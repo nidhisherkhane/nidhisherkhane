@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Nidhi 👋
 
 🎓 Electronics and Communication Engineering Undergraduate
